@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Реєстрація користувача — Мій особистий блог</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+        }
+        .header {
+            background-color: #3b99fc;
+            border-bottom: 2px solid #ff0000;
+            padding: 10px 25px;
+            overflow: hidden;
+        }
+        .header-left {
+            float: left;
+        }
+        .blog-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #000000;
+            margin: 0;
+        }
+        .author-name {
+            font-size: 13px;
+            font-weight: bold;
+            color: #ffffff;
+            margin-top: 2px;
+            padding-left: 35px;
+        }
+        .header-right {
+            float: right;
+            padding-top: 8px;
+        }
+        .header-right a {
+            color: #000000;
+            text-decoration: none;
+            font-size: 14px;
+            margin-left: 18px;
+        }
+        .header-right a:hover {
+            text-decoration: underline;
+        }
+        .main-content {
+            padding: 20px 0 40px 0;
+        }
+        .register-box {
+            width: 340px;
+            margin: 0 auto;
+            border: 1px solid #888888;
+            background-color: #ffffff;
+        }
+        .register-header {
+            background-color: #3b99fc;
+            color: #ffffff;
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+            padding: 12px 10px;
+        }
+        .register-form {
+            padding: 15px 18px 18px 18px;
+        }
+        .form-group {
+            margin-bottom: 12px;
+        }
+        .form-group label {
+            display: block;
+            font-size: 11px;
+            color: #333333;
+            margin-bottom: 5px;
+        }
+        .form-group label.group-label {
+            font-size: 13px;
+        }
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            box-sizing: border-box;
+            height: 32px;
+            padding: 4px 8px;
+            border: 1px solid #cccccc;
+            border-radius: 3px;
+            font-size: 13px;
+            background-color: #ffffff;
+        }
+        .button-row {
+            text-align: right;
+            margin-top: 14px;
+        }
+        .submit-btn {
+            padding: 6px 12px;
+            font-size: 14px;
+            color: #000000;
+            background-color: #f0f0f0;
+            border: 1px solid #888888;
+            border-radius: 2px;
+            cursor: pointer;
+        }
+        .submit-btn:hover {
+            background-color: #e2e2e2;
+        }
+        .footer {
+            background-color: #263238;
+            color: #ffffff;
+            text-align: center;
+            font-size: 11px;
+            line-height: 1.6;
+            padding: 28px 10px 35px 10px;
+            border-top: 2px solid #888888;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-left">
+            <div class="blog-title">Мій особистий блог</div>
+            <div class="author-name">Ігор Прокопенко</div>
+        </div>
+        <div class="header-right">
+            <a href="ProkopenkoLab-10-1.htm">Вхід</a>
+            <a href="ProkopenkoLab-12-1.htm">Реєстрація</a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="register-box">
+            <div class="register-header">Реєстрація користувача</div>
+            <form class="register-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="surname">Прізвище</label>
+                    <input type="text" id="surname" name="surname" required>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div>&copy; Всі права захищені.</div>
+        <div>Розробник: студент 303-ТН навчальної групи Прокопенко І.І.</div>
+    </div>
+</body>
+</html>
